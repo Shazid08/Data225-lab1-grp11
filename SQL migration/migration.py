@@ -45,7 +45,7 @@ def create_table(cursor, table_name, column_types):
 connection = pymysql.connect(
     host='localhost',
     user='root',
-    password='Shazid@0000',
+    password='<your-mysql-password>',
     database='The_Movies_Dataset'
 )
 

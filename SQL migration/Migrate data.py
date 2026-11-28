@@ -32,7 +32,7 @@ def insert_data_from_csv(cursor, table_name, csv_file):
 connection = pymysql.connect(
     host='localhost',
     user='root',
-    password='Shazid@0000',
+    password='<your-mysql-password>',
     database='The_Movies_Dataset'
 )
 
