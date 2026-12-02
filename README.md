@@ -1,8 +1,8 @@
-# 🎬 DATA 225 Lab 1: Relational Database for The Movies Dataset
+# 🎬 TMDB Movies: Relational Database in MySQL
 
-Group 11 lab for **DATA 225: Database Systems for Analytics** at San José State University (SJSU).
+A three-person group project on database systems for analytics.
 
-The lab takes the Kaggle **The Movies Dataset** (movie metadata, cast, crew, keywords, ratings), cleans and normalizes it into separate tables, and migrates it into **MySQL**. It then demonstrates SQL queries, stored procedures and triggers on the result.
+The project takes the Kaggle **The Movies Dataset** (movie metadata, cast, crew, keywords, ratings), cleans and normalizes it into separate tables, and migrates it into **MySQL**. It then demonstrates SQL queries, stored procedures and triggers on the result.
 
 ## 📂 Contents
 
@@ -15,7 +15,7 @@ The lab takes the Kaggle **The Movies Dataset** (movie metadata, cast, crew, key
 | `Query.sql` | Analytical and CRUD queries (top-revenue films, genre joins, counts, `CASE` classification, …) |
 | `procedures.sql` | Stored procedures such as `add_movie`, `update_movie_revenue`, `delete_movie` |
 | `trigger.sql` | Triggers for audit logging, rating-change logging, and blocking deletion of released movies |
-| `Report.pdf` | Full lab report |
+| `Report.pdf` | Full project report |
 
 ## 🛠️ Tech stack
 
